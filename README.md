@@ -8,10 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/gerdd1/tutorial4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tutorial4-dark.svg"><img src="assets/project-tutorial4-light.svg" width="49%" alt="tutorial4"></picture></a>&nbsp;<a href="https://github.com/gerdd1/tutorial2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tutorial2-dark.svg"><img src="assets/project-tutorial2-light.svg" width="49%" alt="tutorial2"></picture></a>
-
-<a href="https://github.com/gerdd1/tut1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tut1-dark.svg"><img src="assets/project-tut1-light.svg" width="49%" alt="tut1"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>

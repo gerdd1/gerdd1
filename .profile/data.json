@@ -1,0 +1,201 @@
+{
+ "key": "71c8ea7e",
+ "stars": 0,
+ "contributions": 310,
+ "repos": 8,
+ "followers": 5,
+ "languages": [
+  [
+   "Java",
+   5587
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 36,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 52,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 105,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 3,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 19,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 24,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 28,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 17,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 25,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 5,
+  "longest": 5
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "gerdd1",
+   "url": "https://github.com/gerdd1/gerdd1",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "opensro",
+   "url": "https://github.com/gerdd1/opensro",
+   "text": "🏯 Silkroad Online v1.150 rebuilt end to end: a WebGPU browser client 🎮, a Go game server ⚔️ and the asset pipeline 🧰 that ties them together. Play in your browser.",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "Bearycuda-Trials",
+   "url": "https://github.com/gerdd1/Bearycuda-Trials",
+   "text": "RuneLite plugin for the Barracuda Trials",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "winutil",
+   "url": "https://github.com/gerdd1/winutil",
+   "text": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
+   "fork": true,
+   "stars": 0,
+   "language": "PowerShell",
+   "topics": []
+  },
+  {
+   "name": "tutorial4",
+   "url": "https://github.com/gerdd1/tutorial4",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "tutorial2",
+   "url": "https://github.com/gerdd1/tutorial2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "tut1",
+   "url": "https://github.com/gerdd1/tut1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Khub",
+   "url": "https://github.com/gerdd1/Khub",
+   "text": "A repo for all my released BetterDiscord plugins and themes.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}
